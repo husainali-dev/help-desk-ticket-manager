@@ -1,0 +1,5 @@
+101,Alex,N,Cannot connect to campus Wi-Fi
+102,Sam,N,Forgot email password
+103,Emma,U,Laptop will not turn on before exam
+104,Liam,N,Printer shows paper jam error
+105,Nora,U,Lost access to course website

@@ -1,0 +1,6 @@
+helpdesk
+helpdesk.exe
+*.o
+cmake-build-*/
+build/
+.idea/
